@@ -87,10 +87,10 @@ export default function CarritoPage() {
             return(
             <div key={id} className="card flex flex-wrap items-center gap-4 p-4">
               <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-lg bg-brand-50 text-[10px] text-brand-300" onClick={() => navigate(`/producto/${producto.id}`)}>
-                {imagenUrl ? (
-            <img src={imagenUrl} alt={producto.nombre} className="h-full w-full object-contain" />
+                {producto.imagenes?.[0] ? (
+            <img src={imagenUrl} alt={producto.nombre} className="h-full w-full object-contain p-4" />
           ) : (
-            <span className="text-sm text-brand-300">Imagen del producto</span>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Image-not-found.png" alt="" className="h-full w-full object-contain" />
           )}
               </div>
               <div className="min-w-[140px] flex-1">
