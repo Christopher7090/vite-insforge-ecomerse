@@ -67,8 +67,8 @@ export default function AdminProductosPage() {
                   <tr key={p.id} className="hover:bg-slate-50">
                     <td className="flex items-center gap-3 px-4 py-3">
                       <div className="h-10 w-10 shrink-0 rounded bg-brand-50 flex items-center justify-center overflow-hidden">
-                        {producto.imagenes?.[0] ? (
-                              <img src={imagenUrl} alt={producto.nombre} className="h-full w-full object-contain p-4" />
+                        {p.imagenes?.[0] ? (
+                              <img src={imagenUrl} alt={p.nombre} className="h-full w-full object-contain p-4" />
                             ) : (
                               <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Image-not-found.png" alt="" className="h-full w-full object-contain" />
                             )}
