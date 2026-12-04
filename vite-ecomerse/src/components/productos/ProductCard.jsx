@@ -15,7 +15,7 @@ export default function ProductCard({ producto, categoriaNombre }) {
           {producto.imagenes?.[0] ? (
             <img src={imagenUrl} alt={producto.nombre} className="h-full w-full object-contain p-4" />
           ) : (
-            <img src="../../src/assets/images.png" alt="" className="h-full w-full object-contain" />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Image-not-found.png" alt="" className="h-full w-full object-contain" />
           )}
         </div>
         <div className="flex flex-1 flex-col gap-1.5 p-4 pb-0">
