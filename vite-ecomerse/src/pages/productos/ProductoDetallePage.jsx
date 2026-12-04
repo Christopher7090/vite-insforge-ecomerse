@@ -73,10 +73,10 @@ export default function ProductoDetallePage() {
 
       <div className="mt-6 grid grid-cols-1 gap-8 md:grid-cols-2">
         <div className="card flex aspect-square items-center justify-center bg-brand-50">
-          {imagenUrl ? (
-            <img src={imagenUrl} alt={producto.nombre} className="h-full w-full object-contain p-6" />
+         {producto.imagenes?.[0] ? (
+            <img src={imagenUrl} alt={producto.nombre} className="h-full w-full object-contain p-4" />
           ) : (
-            <span className="text-sm text-brand-300">Imagen del producto</span>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Image-not-found.png" alt="" className="h-full w-full object-contain" />
           )}
         </div>
 
